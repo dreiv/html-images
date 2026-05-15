@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Images Tutorial</title>
+    <style>
+      img {
+        display: block;
+        width: 400px;
+        height: 273px;
+        background-color: #e2e5e7;
+        border-radius: 8px;
+        position: relative;
+        font-family: sans-serif;
+        animation: pulse 1.5s infinite ease-in-out;
+      }
+
+      img::after {
+        content: attr(alt);
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: inherit;
+        color: #666;
+        text-align: center;
+        padding: 20px;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          background-color: #e2e5e7;
+        }
+        50% {
+          background-color: #f0f2f3;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Basic image embed with Loader</h1>
+
+    <figure>
+      <img
+        src="https://github.com/mdn/learning-area/blob/main/html/multimedia-and-embedding/tasks/images/images/blueberries.jpg?raw=true"
+        alt="Bunch of blueberries"
+        width="400"
+        height="273"
+      />
+      <figcaption>Healthy and nutritious blueberries</figcaption>
+    </figure>
+
+    <p>
+      The grey box appears while the image is loading or if the link is broken.
+    </p>
+  </body>
+</html>
